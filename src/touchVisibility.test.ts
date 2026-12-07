@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { parseTouchParam, shouldShowVirtualPad, type VirtualPadVisibilityInput } from './device';
+import { parseTouchParam, shouldShowVirtualPad, type VirtualPadVisibilityInput } from './device.js';
 
 const phone: VirtualPadVisibilityInput = { touch: true, landscape: true, param: null, realGamepad: false };
 

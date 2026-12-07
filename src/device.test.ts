@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { computeMobileUi, isPortrait, type MobileEnvironment } from './device';
+import { computeMobileUi, isPortrait, type MobileEnvironment } from './device.js';
 
 const phoneLandscape: MobileEnvironment = { coarsePointer: true, width: 844, height: 390, installed: false, fullscreen: false, fullscreenSupported: true };
 

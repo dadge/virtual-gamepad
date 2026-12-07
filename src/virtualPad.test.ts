@@ -12,8 +12,8 @@ import {
   computeStick,
   hasRealGamepad,
   isInsideCircle,
-} from './virtualPad';
-import { STANDARD_BUTTON } from './gamepad';
+} from './virtualPad.js';
+import { STANDARD_BUTTON } from './gamepad.js';
 
 const R = 65;
 

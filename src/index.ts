@@ -15,7 +15,7 @@
  * });
  * ```
  */
-export { STANDARD_BUTTON, type VirtualGamepad } from './gamepad';
+export { STANDARD_BUTTON, type VirtualGamepad } from './gamepad.js';
 export {
   computeMobileUi,
   isPortrait,
@@ -25,8 +25,8 @@ export {
   type MobileUiState,
   type TouchParam,
   type VirtualPadVisibilityInput,
-} from './device';
-export { readEnvironment } from './env';
+} from './device.js';
+export { readEnvironment } from './env.js';
 export {
   BUTTON_SLIDE_TOLERANCE,
   STICK_DEAD_ZONE,
@@ -42,11 +42,11 @@ export {
   type VirtualButton,
   type VirtualPadOptions,
   type VirtualPadSnapshot,
-} from './virtualPad';
+} from './virtualPad.js';
 export {
   installTouchControls,
   setVirtualPadSuspended,
   type TouchControlsHandle,
   type TouchControlsOptions,
   type TouchLabels,
-} from './touchControls';
+} from './touchControls.js';

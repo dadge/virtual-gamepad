@@ -10,8 +10,8 @@
  *  - plusieurs doigts simultanés = plusieurs contrôles (stick + boutons) ;
  *  - déconnectée (`setConnected(false)`) : tous les appuis sont remis à zéro et ignorés (pas de touche « collée »).
  */
-import { STANDARD_BUTTON } from './gamepad';
-import type { VirtualGamepad } from './gamepad';
+import { STANDARD_BUTTON } from './gamepad.js';
+import type { VirtualGamepad } from './gamepad.js';
 
 /**
  * Indice (navigateur) de la manette virtuelle : hors de la plage 0..3 des vraies manettes, pour ne jamais

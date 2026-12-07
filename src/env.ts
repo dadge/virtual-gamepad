@@ -1,7 +1,7 @@
 /**
  * Lecture de l'environnement navigateur (protégée : ne lève jamais, fonctionne aussi hors navigateur / sous Node).
  */
-import type { MobileEnvironment } from './device';
+import type { MobileEnvironment } from './device.js';
 
 /** Lit l'environnement courant (pointeur grossier, taille de fenêtre, plein écran, application installée). */
 export function readEnvironment(): MobileEnvironment {

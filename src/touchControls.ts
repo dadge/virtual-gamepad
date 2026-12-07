@@ -21,9 +21,9 @@
  *
  * Aucune erreur ne doit jamais empêcher de jouer : tout est protégé (`installTouchControls` retourne null en cas d'échec).
  */
-import { computeMobileUi, isPortrait, parseTouchParam, shouldShowVirtualPad, type TouchParam } from './device';
-import { readEnvironment } from './env';
-import type { VirtualGamepad } from './gamepad';
+import { computeMobileUi, isPortrait, parseTouchParam, shouldShowVirtualPad, type TouchParam } from './device.js';
+import { readEnvironment } from './env.js';
+import type { VirtualGamepad } from './gamepad.js';
 import {
   BUTTON_SLIDE_TOLERANCE,
   VIRTUAL_PAD_INDEX,
@@ -31,7 +31,7 @@ import {
   hasRealGamepad,
   isInsideCircle,
   type VirtualButton,
-} from './virtualPad';
+} from './virtualPad.js';
 
 /** Attribut posé sur `<html>` par `setVirtualPadSuspended(true)` ; relu par le sondage de `installTouchControls`. */
 const SUSPEND_ATTR = 'data-vp-suspended';

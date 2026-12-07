@@ -5,8 +5,8 @@
  * enregistrement comme manette « extra », destroy propre.
  */
 import { afterEach, describe, expect, it } from 'vitest';
-import { installTouchControls, setVirtualPadSuspended, type TouchControlsHandle, type TouchLabels } from './touchControls';
-import { VIRTUAL_PAD_INDEX, type VirtualGamepad } from './index';
+import { installTouchControls, setVirtualPadSuspended, type TouchControlsHandle, type TouchLabels } from './touchControls.js';
+import { VIRTUAL_PAD_INDEX, type VirtualGamepad } from './index.js';
 
 const LABELS: TouchLabels = {
   padName: 'Manette virtuelle',
