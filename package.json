@@ -16,7 +16,7 @@
     "dist",
     "LICENSE",
     "README.md",
-    "README.en.md"
+    "README.fr.md"
   ],
   "sideEffects": false,
   "scripts": {
