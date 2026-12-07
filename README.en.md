@@ -16,9 +16,19 @@ The pad is exposed as a **standard Gamepad API device** (index `4`, `standard` m
 
 ## Install
 
+From the GitHub repository (today):
+
+```bash
+npm install github:dadge/virtual-gamepad
+```
+
+From npm (once published):
+
 ```bash
 npm install virtual-gamepad
 ```
+
+Both work: the `prepare` script builds `dist/` when installing from git, and `prepublishOnly` when publishing to npm. Pure ESM with `.d.ts` types (Node ≥ 20.19 / ≥ 22.12), also bundled fine by Vite and friends.
 
 ## Quick start
 

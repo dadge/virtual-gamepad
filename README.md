@@ -16,9 +16,19 @@ La manette s'expose comme une **vraie manette standard de l'API Gamepad** (indic
 
 ## Installation
 
+Depuis le dépôt GitHub (aujourd'hui) :
+
+```bash
+npm install github:dadge/virtual-gamepad
+```
+
+Depuis npm (une fois publié) :
+
 ```bash
 npm install virtual-gamepad
 ```
+
+Les deux marchent : le script `prepare` construit `dist/` à l'installation depuis git, et `prepublishOnly` à la publication npm. ESM pur avec types `.d.ts` (Node ≥ 20.19 / ≥ 22.12), pris en charge aussi par les bundlers (Vite, etc.).
 
 ## Usage rapide
 
