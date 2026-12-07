@@ -1,0 +1,51 @@
+{
+  "name": "virtual-gamepad",
+  "version": "0.1.0",
+  "description": "Manette virtuelle tactile (stick analogique + boutons A/B/X/Y + pause) pour jeux web, exposée comme une manette standard (Gamepad API). Zéro dépendance, DOM natif — fonctionne avec Phaser ou sans.",
+  "type": "module",
+  "license": "MIT",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md",
+    "README.en.md"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "prepublishOnly": "npm run typecheck && npm run build && npm test"
+  },
+  "keywords": [
+    "gamepad",
+    "virtual-gamepad",
+    "touch",
+    "touchscreen",
+    "onscreen-controls",
+    "mobile",
+    "phaser",
+    "web-game"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dadge/virtual-gamepad.git"
+  },
+  "homepage": "https://github.com/dadge/virtual-gamepad",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "devDependencies": {
+    "happy-dom": "^18.0.1",
+    "typescript": "~5.9.3",
+    "vitest": "^3.2.7"
+  }
+}
